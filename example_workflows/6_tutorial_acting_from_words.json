@@ -1,0 +1,522 @@
+{
+ "id": "5ce3e706-c9cb-44da-ab52-9cef9570a6ad",
+ "revision": 0,
+ "last_node_id": 30,
+ "last_link_id": 2,
+ "nodes": [
+  {
+   "id": 20,
+   "type": "PixelEaselGNMScriptHelper",
+   "pos": [
+    0,
+    60
+   ],
+   "size": [
+    380,
+    220
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMScriptHelper"
+   },
+   "inputs": [
+    {
+     "localized_name": "idea",
+     "name": "idea",
+     "type": "STRING",
+     "widget": {
+      "name": "idea"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seconds",
+     "name": "seconds",
+     "type": "FLOAT",
+     "widget": {
+      "name": "seconds"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "title": "Script Helper",
+   "widgets_values": [
+    "She hears a noise, gets scared, then laughs about it",
+    4
+   ],
+   "widgets_values_named": {
+    "idea": "She hears a noise, gets scared, then laughs about it",
+    "seconds": 4
+   }
+  },
+  {
+   "id": 21,
+   "type": "PreviewAny",
+   "pos": [
+    0,
+    350
+   ],
+   "size": [
+    380,
+    610
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "Paste this into any chat model",
+   "widgets_values": [],
+   "widgets_values_named": {}
+  },
+  {
+   "id": 1,
+   "type": "PixelEaselGNMStudio",
+   "pos": [
+    460,
+    60
+   ],
+   "size": [
+    1000,
+    970
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMStudio"
+   },
+   "inputs": [
+    {
+     "localized_name": "script",
+     "name": "script",
+     "type": "STRING",
+     "widget": {
+      "name": "script"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seconds",
+     "name": "seconds",
+     "type": "FLOAT",
+     "widget": {
+      "name": "seconds"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face",
+     "name": "face",
+     "type": "COMBO",
+     "widget": {
+      "name": "face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_seed",
+     "name": "face_seed",
+     "type": "INT",
+     "widget": {
+      "name": "face_seed"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "COMBO",
+     "widget": {
+      "name": "background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "framing",
+     "name": "framing",
+     "type": "COMBO",
+     "widget": {
+      "name": "framing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size",
+     "name": "size",
+     "type": "COMBO",
+     "widget": {
+      "name": "size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "natural_movement",
+     "name": "natural_movement",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "natural_movement"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_reading",
+     "name": "face_reading",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_reading"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smoothing",
+     "name": "smoothing",
+     "type": "FLOAT",
+     "widget": {
+      "name": "smoothing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "poses",
+     "name": "poses",
+     "type": "STRING",
+     "widget": {
+      "name": "poses"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_at",
+     "name": "start_at",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_at"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "video_fps",
+     "name": "video_fps",
+     "type": "COMBO",
+     "widget": {
+      "name": "video_fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "original_strength",
+     "name": "original_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "original_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "use",
+     "name": "use",
+     "type": "COMBO",
+     "widget": {
+      "name": "use"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "longest_side",
+     "name": "longest_side",
+     "type": "INT",
+     "widget": {
+      "name": "longest_side"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "image",
+     "name": "image",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": null
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "shape": 7,
+     "type": "GNM_MOTION",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": [
+      2
+     ]
+    },
+    {
+     "localized_name": "frames",
+     "name": "frames",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "type": "GNM_MOTION",
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    "",
+    "",
+    4,
+    "Neutral",
+    1,
+    "Grey",
+    "Dark",
+    "Auto",
+    "Auto",
+    true,
+    24,
+    768,
+    768,
+    "Fast",
+    1,
+    "{}",
+    0,
+    "Same as video",
+    1,
+    "Both",
+    1024
+   ],
+   "widgets_values_named": {
+    "studio": "",
+    "script": "",
+    "seconds": 4,
+    "face": "Neutral",
+    "face_seed": 1,
+    "style": "Grey",
+    "background": "Dark",
+    "framing": "Auto",
+    "size": "Auto",
+    "natural_movement": true,
+    "fps": 24,
+    "width": 768,
+    "height": 768,
+    "face_reading": "Fast",
+    "smoothing": 1,
+    "poses": "{}",
+    "start_at": 0,
+    "video_fps": "Same as video",
+    "original_strength": 1,
+    "use": "Both",
+    "longest_side": 1024
+   }
+  },
+  {
+   "id": 4,
+   "type": "SaveVideo",
+   "pos": [
+    1540,
+    60
+   ],
+   "size": [
+    520,
+    560
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "properties": {},
+   "inputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "link": 2
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "codec",
+     "name": "format.codec",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format.codec"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "format",
+     "name": "format",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "codec",
+     "name": "codec",
+     "shape": 7,
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "codec"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    }
+   ],
+   "title": "Save the head",
+   "widgets_values": [
+    "gnm/script",
+    "auto",
+    "auto",
+    "auto"
+   ],
+   "widgets_values_named": {
+    "filename_prefix": "gnm/script",
+    "format": "auto",
+    "format.codec": "auto",
+    "codec": "auto"
+   }
+  }
+ ],
+ "links": [
+  [
+   1,
+   20,
+   0,
+   21,
+   0,
+   "STRING"
+  ],
+  [
+   2,
+   1,
+   1,
+   4,
+   0,
+   "VIDEO"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "Acting from words",
+   "bounding": [
+    -20,
+    -20,
+    2100,
+    1040
+   ],
+   "color": "#3f3f46",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.5,
+   "offset": [
+    480,
+    300
+   ]
+  }
+ },
+ "version": 0.4
+}

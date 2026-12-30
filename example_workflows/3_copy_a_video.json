@@ -1,0 +1,894 @@
+{
+ "id": "3329ae65-acf2-49c6-8cc4-fb2092253af1",
+ "revision": 0,
+ "last_node_id": 9,
+ "last_link_id": 9,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "PixelEaselGNMStudio",
+   "pos": [
+    480,
+    60
+   ],
+   "size": [
+    720,
+    890
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMStudio"
+   },
+   "inputs": [
+    {
+     "localized_name": "script",
+     "name": "script",
+     "type": "STRING",
+     "widget": {
+      "name": "script"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seconds",
+     "name": "seconds",
+     "type": "FLOAT",
+     "widget": {
+      "name": "seconds"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face",
+     "name": "face",
+     "type": "COMBO",
+     "widget": {
+      "name": "face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_seed",
+     "name": "face_seed",
+     "type": "INT",
+     "widget": {
+      "name": "face_seed"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "COMBO",
+     "widget": {
+      "name": "background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "framing",
+     "name": "framing",
+     "type": "COMBO",
+     "widget": {
+      "name": "framing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size",
+     "name": "size",
+     "type": "COMBO",
+     "widget": {
+      "name": "size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "natural_movement",
+     "name": "natural_movement",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "natural_movement"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_reading",
+     "name": "face_reading",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_reading"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smoothing",
+     "name": "smoothing",
+     "type": "FLOAT",
+     "widget": {
+      "name": "smoothing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "poses",
+     "name": "poses",
+     "type": "STRING",
+     "widget": {
+      "name": "poses"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_at",
+     "name": "start_at",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_at"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "video_fps",
+     "name": "video_fps",
+     "type": "COMBO",
+     "widget": {
+      "name": "video_fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "original_strength",
+     "name": "original_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "original_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "use",
+     "name": "use",
+     "type": "COMBO",
+     "widget": {
+      "name": "use"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "longest_side",
+     "name": "longest_side",
+     "type": "INT",
+     "widget": {
+      "name": "longest_side"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "image",
+     "name": "image",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": 7
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "shape": 7,
+     "type": "GNM_MOTION",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    },
+    {
+     "localized_name": "frames",
+     "name": "frames",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "type": "GNM_MOTION",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "widgets_values": [
+    "",
+    "",
+    4,
+    "Neutral",
+    1,
+    "Grey",
+    "Dark",
+    "Auto",
+    "Auto",
+    true,
+    24,
+    768,
+    768,
+    "Fast",
+    1,
+    "{}",
+    0,
+    "Same as video",
+    1,
+    "Both",
+    1024
+   ],
+   "widgets_values_named": {
+    "studio": "",
+    "script": "",
+    "seconds": 4,
+    "face": "Neutral",
+    "face_seed": 1,
+    "style": "Grey",
+    "background": "Dark",
+    "framing": "Auto",
+    "size": "Auto",
+    "natural_movement": true,
+    "fps": 24,
+    "width": 768,
+    "height": 768,
+    "face_reading": "Fast",
+    "smoothing": 1,
+    "poses": "{}",
+    "start_at": 0,
+    "video_fps": "Same as video",
+    "original_strength": 1,
+    "use": "Both",
+    "longest_side": 1024
+   }
+  },
+  {
+   "id": 2,
+   "type": "PixelEaselGNMRender",
+   "pos": [
+    1240,
+    60
+   ],
+   "size": [
+    300,
+    322
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMRender"
+   },
+   "inputs": [
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "type": "GNM_MOTION",
+     "link": 1
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "COMBO",
+     "widget": {
+      "name": "background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "framing",
+     "name": "framing",
+     "type": "COMBO",
+     "widget": {
+      "name": "framing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size",
+     "name": "size",
+     "type": "COMBO",
+     "widget": {
+      "name": "size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "longest_side",
+     "name": "longest_side",
+     "type": "INT",
+     "widget": {
+      "name": "longest_side"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "behind",
+     "name": "behind",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 9
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "frames",
+     "name": "frames",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": [
+      2
+     ]
+    },
+    {
+     "localized_name": "depth",
+     "name": "depth",
+     "type": "IMAGE",
+     "links": [
+      3
+     ]
+    },
+    {
+     "localized_name": "normal",
+     "name": "normal",
+     "type": "IMAGE",
+     "links": [
+      4
+     ]
+    },
+    {
+     "localized_name": "mask",
+     "name": "mask",
+     "type": "MASK",
+     "links": null
+    },
+    {
+     "localized_name": "face_parts",
+     "name": "face_parts",
+     "type": "IMAGE",
+     "links": [
+      5
+     ]
+    },
+    {
+     "localized_name": "landmarks",
+     "name": "landmarks",
+     "type": "IMAGE",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "widgets_values": [
+    "Blue",
+    "Dark",
+    "Auto",
+    "Auto",
+    768,
+    768,
+    768
+   ],
+   "widgets_values_named": {
+    "style": "Blue",
+    "background": "Dark",
+    "framing": "Auto",
+    "size": "Auto",
+    "width": 768,
+    "height": 768,
+    "longest_side": 768
+   }
+  },
+  {
+   "id": 3,
+   "type": "SaveVideo",
+   "pos": [
+    1600,
+    60
+   ],
+   "size": [
+    380,
+    106
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "properties": {},
+   "inputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "link": 2
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "codec",
+     "name": "format.codec",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format.codec"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "format",
+     "name": "format",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "codec",
+     "name": "codec",
+     "shape": 7,
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "codec"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    "gnm/head",
+    "auto",
+    "auto",
+    "auto"
+   ],
+   "widgets_values_named": {
+    "filename_prefix": "gnm/head",
+    "format": "auto",
+    "format.codec": "auto",
+    "codec": "auto"
+   }
+  },
+  {
+   "id": 4,
+   "type": "PreviewImage",
+   "pos": [
+    1240,
+    540
+   ],
+   "size": [
+    340,
+    26
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "title": "Depth"
+  },
+  {
+   "id": 5,
+   "type": "PreviewImage",
+   "pos": [
+    1620,
+    540
+   ],
+   "size": [
+    340,
+    26
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 4
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "title": "Normal"
+  },
+  {
+   "id": 6,
+   "type": "PreviewImage",
+   "pos": [
+    1240,
+    940
+   ],
+   "size": [
+    340,
+    26
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "title": "Face parts"
+  },
+  {
+   "id": 7,
+   "type": "PreviewImage",
+   "pos": [
+    1620,
+    940
+   ],
+   "size": [
+    340,
+    26
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewImage"
+   },
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "title": "Landmarks"
+  },
+  {
+   "id": 8,
+   "type": "LoadVideo",
+   "pos": [
+    60,
+    60
+   ],
+   "size": [
+    380,
+    549
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "LoadVideo"
+   },
+   "inputs": [
+    {
+     "localized_name": "file",
+     "name": "file",
+     "type": "COMBO",
+     "widget": {
+      "name": "file"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "VIDEO",
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      7,
+      8
+     ]
+    }
+   ],
+   "title": "Your video (one clear face)",
+   "widgets_values": [
+    "",
+    "image"
+   ],
+   "widgets_values_named": {
+    "file": "clip.mp4",
+    "upload": "image"
+   }
+  },
+  {
+   "id": 9,
+   "type": "GetVideoComponents",
+   "pos": [
+    60,
+    560
+   ],
+   "size": [
+    300,
+    106
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "GetVideoComponents"
+   },
+   "inputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "link": 8
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": [
+      9
+     ]
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "type": "AUDIO",
+     "links": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "links": null
+    },
+    {
+     "localized_name": "bit_depth",
+     "name": "bit_depth",
+     "type": "COMBO",
+     "links": null
+    },
+    {
+     "localized_name": "color_space",
+     "name": "color_space",
+     "type": "COMBO",
+     "links": null
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   1,
+   3,
+   2,
+   0,
+   "GNM_MOTION"
+  ],
+  [
+   2,
+   2,
+   1,
+   3,
+   0,
+   "VIDEO"
+  ],
+  [
+   3,
+   2,
+   2,
+   4,
+   0,
+   "IMAGE"
+  ],
+  [
+   4,
+   2,
+   3,
+   5,
+   0,
+   "IMAGE"
+  ],
+  [
+   5,
+   2,
+   5,
+   6,
+   0,
+   "IMAGE"
+  ],
+  [
+   6,
+   2,
+   6,
+   7,
+   0,
+   "IMAGE"
+  ],
+  [
+   7,
+   8,
+   0,
+   1,
+   21,
+   "VIDEO"
+  ],
+  [
+   8,
+   8,
+   0,
+   9,
+   0,
+   "VIDEO"
+  ],
+  [
+   9,
+   9,
+   0,
+   2,
+   8,
+   "IMAGE"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  }
+ },
+ "version": 0.4
+}

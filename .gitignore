@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.part
+packs/*/models/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

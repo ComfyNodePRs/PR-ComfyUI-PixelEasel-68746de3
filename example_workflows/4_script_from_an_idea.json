@@ -1,0 +1,416 @@
+{
+ "id": "e09be134-c813-475b-9793-e9c03216dd43",
+ "revision": 0,
+ "last_node_id": 3,
+ "last_link_id": 1,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "PixelEaselGNMStudio",
+   "pos": [
+    480,
+    60
+   ],
+   "size": [
+    720,
+    860
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMStudio"
+   },
+   "inputs": [
+    {
+     "localized_name": "script",
+     "name": "script",
+     "type": "STRING",
+     "widget": {
+      "name": "script"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seconds",
+     "name": "seconds",
+     "type": "FLOAT",
+     "widget": {
+      "name": "seconds"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face",
+     "name": "face",
+     "type": "COMBO",
+     "widget": {
+      "name": "face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_seed",
+     "name": "face_seed",
+     "type": "INT",
+     "widget": {
+      "name": "face_seed"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "style",
+     "name": "style",
+     "type": "COMBO",
+     "widget": {
+      "name": "style"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "background",
+     "name": "background",
+     "type": "COMBO",
+     "widget": {
+      "name": "background"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "framing",
+     "name": "framing",
+     "type": "COMBO",
+     "widget": {
+      "name": "framing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size",
+     "name": "size",
+     "type": "COMBO",
+     "widget": {
+      "name": "size"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "natural_movement",
+     "name": "natural_movement",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "natural_movement"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fps",
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_reading",
+     "name": "face_reading",
+     "type": "COMBO",
+     "widget": {
+      "name": "face_reading"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smoothing",
+     "name": "smoothing",
+     "type": "FLOAT",
+     "widget": {
+      "name": "smoothing"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "poses",
+     "name": "poses",
+     "type": "STRING",
+     "widget": {
+      "name": "poses"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_at",
+     "name": "start_at",
+     "type": "FLOAT",
+     "widget": {
+      "name": "start_at"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "video_fps",
+     "name": "video_fps",
+     "type": "COMBO",
+     "widget": {
+      "name": "video_fps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "original_strength",
+     "name": "original_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "original_strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "use",
+     "name": "use",
+     "type": "COMBO",
+     "widget": {
+      "name": "use"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "longest_side",
+     "name": "longest_side",
+     "type": "INT",
+     "widget": {
+      "name": "longest_side"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "image",
+     "name": "image",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "shape": 7,
+     "type": "VIDEO",
+     "link": null
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "shape": 7,
+     "type": "GNM_MOTION",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    },
+    {
+     "localized_name": "frames",
+     "name": "frames",
+     "type": "IMAGE",
+     "links": null
+    },
+    {
+     "localized_name": "motion",
+     "name": "motion",
+     "type": "GNM_MOTION",
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    "",
+    "",
+    4,
+    "Neutral",
+    1,
+    "Grey",
+    "Dark",
+    "Auto",
+    "Auto",
+    true,
+    24,
+    768,
+    768,
+    "Fast",
+    1,
+    "{}",
+    0,
+    "Same as video",
+    1,
+    "Both",
+    1024
+   ],
+   "widgets_values_named": {
+    "studio": "",
+    "script": "",
+    "seconds": 4,
+    "face": "Neutral",
+    "face_seed": 1,
+    "style": "Grey",
+    "background": "Dark",
+    "framing": "Auto",
+    "size": "Auto",
+    "natural_movement": true,
+    "fps": 24,
+    "width": 768,
+    "height": 768,
+    "face_reading": "Fast",
+    "smoothing": 1,
+    "poses": "{}",
+    "start_at": 0,
+    "video_fps": "Same as video",
+    "original_strength": 1,
+    "use": "Both",
+    "longest_side": 1024
+   }
+  },
+  {
+   "id": 2,
+   "type": "PixelEaselGNMScriptHelper",
+   "pos": [
+    60,
+    60
+   ],
+   "size": [
+    380,
+    200
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PixelEaselGNMScriptHelper"
+   },
+   "inputs": [
+    {
+     "localized_name": "idea",
+     "name": "idea",
+     "type": "STRING",
+     "widget": {
+      "name": "idea"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "seconds",
+     "name": "seconds",
+     "type": "FLOAT",
+     "widget": {
+      "name": "seconds"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "widgets_values": [
+    "She hears a noise, gets scared, then sees it is only the cat and laughs.",
+    4
+   ],
+   "widgets_values_named": {
+    "idea": "She hears a noise, gets scared, then sees it is only the cat and laughs.",
+    "seconds": 4
+   }
+  },
+  {
+   "id": 3,
+   "type": "PreviewAny",
+   "pos": [
+    60,
+    420
+   ],
+   "size": [
+    380,
+    122
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "properties": {
+    "Node name for S&R": "PreviewAny"
+   },
+   "inputs": [
+    {
+     "localized_name": "source",
+     "name": "source",
+     "type": "*",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "title": "Give this to any LLM, paste the answer into script",
+   "widgets_values": [],
+   "widgets_values_named": {}
+  }
+ ],
+ "links": [
+  [
+   1,
+   2,
+   0,
+   3,
+   0,
+   "STRING"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  }
+ },
+ "version": 0.4
+}

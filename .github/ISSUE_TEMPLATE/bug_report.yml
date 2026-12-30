@@ -1,0 +1,29 @@
+name: Something doesn't work
+description: Tell us what happened
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect? A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Text from the ComfyUI window
+      description: The red lines, or everything after you pressed Run.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: ComfyUI version, Python version, system
+      placeholder: ComfyUI 0.x, Python 3.12, Windows 11, RTX 4070
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow
+      description: Drag the .json file here, if you can share it.
