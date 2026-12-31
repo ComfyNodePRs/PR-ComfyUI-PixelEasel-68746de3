@@ -6,10 +6,9 @@ license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = ["ai-edge-litert"]
 
-# Before publishing to the Comfy Registry: fill in both lines and remove the "#".
-# The PublisherId can never be changed.
-# [project.urls]
-# Repository = "https://github.com/pixel-easel/ComfyUI-PixelEasel"
-# [tool.comfy]
-# PublisherId = ""
-# DisplayName = "PixelEasel"
+[project.urls]
+Repository = "https://github.com/pixel-easel/ComfyUI-PixelEasel"
+
+[tool.comfy]
+PublisherId = "pixel-easel"
+DisplayName = "Pixel Easel"
