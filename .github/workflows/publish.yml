@@ -1,15 +1,28 @@
-# Publishes to the Comfy Registry. It only runs when you start it by hand (Actions > Publish > Run workflow).
-# Before: fill in Repository and PublisherId in pyproject.toml, and add the secret REGISTRY_ACCESS_TOKEN.
-name: Publish to Comfy Registry
+name: Publish to Comfy registry
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "pyproject.toml"
+
 permissions:
-  contents: read
+  issues: write
+
 jobs:
-  publish:
+  publish-node:
+    name: Publish Custom Node to registry
     runs-on: ubuntu-latest
+    if: ${{ github.repository_owner == 'pixel-easel' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: Comfy-Org/publish-node-action@main
+      - name: Check out code
+        uses: actions/checkout@v4
         with:
+          submodules: true
+      - name: Publish Custom Node
+        uses: Comfy-Org/publish-node-action@v1
+        with:
+          ## Add your own personal access token to your Github Repository secrets and reference it here.
           personal_access_token: ${{ secrets.REGISTRY_ACCESS_TOKEN }}
